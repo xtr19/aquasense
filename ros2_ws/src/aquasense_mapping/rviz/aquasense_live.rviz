@@ -1,0 +1,68 @@
+Panels:
+  - Class: rviz_common/Displays
+    Help Height: 78
+    Name: Displays
+    Tree Height: 556
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 1
+      Cell Size: 20
+      Class: rviz_default_plugins/Grid
+      Color: 40; 60; 90; 100
+      Enabled: true
+      Name: Abyssal Reference Grid
+      Offset:
+        Z: -1000
+      Plane Cell Count: 50
+      Reference Frame: world
+    - Alpha: 0.9
+      Autocomputing pt size: false
+      Class: rviz_default_plugins/PointCloud2
+      Color Transformer: RGBF32
+      Enabled: true
+      Name: Seafloor Points
+      Size (Pixels): 6
+      Style: Squares
+      Topic:
+        Value: /seafloor_points
+      Value: true
+    - Alpha: 0.55
+      Autocomputing pt size: false
+      Class: rviz_default_plugins/PointCloud2
+      Color Transformer: RGBF32
+      Enabled: true
+      Name: AI Fusion Heatmap
+      Size (Pixels): 7
+      Style: Squares
+      Topic:
+        Value: /aquasense/prospectivity_map
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Fused Prospects
+      Topic:
+        Value: /fused_prospects
+      Value: true
+    - Alpha: 1
+      Class: rviz_default_plugins/Path
+      Color: 0; 255; 255
+      Enabled: true
+      Line Width: 0.15
+      Name: Trajectory Path
+      Topic:
+        Value: /trajectory
+      Value: true
+  Global Options:
+    Background Color: 8; 12; 20
+    Fixed Frame: world
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 240.0
+      Focal Point:
+        X: 0
+        Y: 20
+        Z: -980
+      Pitch: 0.6
+      Yaw: 4.1

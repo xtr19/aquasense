@@ -1,0 +1,182 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Grid1
+        - /Seafloor Terrain1
+        - /Prospectivity Map1
+        - /Anomaly Targets1
+        - /Mission Path1
+      Splitter Ratio: 0.5
+    Tree Height: 700
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Cell Size: 20
+      Color: 160; 160; 160
+      Enabled: true
+      Line Style:
+        Line Width: 0.03
+        Value: Lines
+      Normal Cell Count: 10
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Plane: XY
+      Plane Cell Count: 100
+      Reference Frame: world
+      Value: true
+
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Seafloor Terrain
+      Enabled: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /aquasense/seafloor_pointcloud
+      Style: Points
+      Size (Pixels): 4
+      Color Transformer: FlatColor
+      Color: 150; 150; 150
+      Position Transformer: XYZ
+      Use Fixed Frame: true
+      Selectable: true
+      Autocompute Value Bounds: true
+      Autocompute Intensity Bounds: true
+
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Prospectivity Map
+      Enabled: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /aquasense/prospectivity_map
+      Style: Points
+      Size (Pixels): 8
+      Color Transformer: Intensity
+      Use Fixed Frame: true
+      Selectable: true
+      Autocompute Value Bounds: true
+      Autocompute Intensity Bounds: true
+      Min Intensity: 0.0
+      Max Intensity: 1.0
+
+    - Class: rviz_default_plugins/Marker
+      Name: Seafloor Mesh
+      Enabled: true
+      Namespaces:
+        {}
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /aquasense/seafloor_mesh
+      Queue Size: 100
+
+    - Class: rviz_default_plugins/Marker
+      Name: Anomaly Targets
+      Enabled: true
+      Namespaces:
+        {}
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /aquasense/anomaly_3d_markers
+      Queue Size: 100
+
+    - Class: rviz_default_plugins/Path
+      Name: Mission Path
+      Enabled: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /aquasense/mission_path
+      Color: 255; 255; 0
+      Line Style: Lines
+      Line Width: 0.15
+      Buffer Length: 1
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Pose Style: None
+
+    - Class: rviz_default_plugins/Axes
+      Name: AUV Position
+      Enabled: true
+      Length: 8
+      Radius: 0.5
+      Reference Frame: world
+      X Color: 255; 0; 0
+      Y Color: 0; 255; 0
+      Z Color: 0; 0; 255
+
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: false
+      Frame Timeout: 15
+      Marker Scale: 1
+      Show Arrows: true
+      Show Axes: true
+      Show Names: false
+
+  Enabled: true
+
+  Global Options:
+    Background Color: 20; 25; 35
+    Default Light: true
+    Fixed Frame: world
+    Frame Rate: 30
+
+  Name: AQUASENSE 3D Seafloor Exploration
+
+  Tools:
+    - Class: rviz_default_plugins/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+    - Class: rviz_default_plugins/PublishPoint
+
+  Value: true
+
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 120
+      Focal Point:
+        X: 35
+        Y: -40.5
+        Z: -296
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 1
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.01
+      Pitch: 0.65
+      Target Frame: world
+      Yaw: 0.8
+      Zero Focal Shape Scale: 1
+
+Window Geometry:
+  Height: 900
+  Width: 1500
+  X: 50
+  Y: 50

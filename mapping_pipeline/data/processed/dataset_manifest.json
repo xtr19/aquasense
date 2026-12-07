@@ -1,0 +1,103 @@
+[
+  {
+    "filename": "aquasense_master_mission_20260928_033451.csv",
+    "source": "/home/atb/aquasense_mapping_ws/data/incoming/aquasense_master_mission_20260928_033451.csv",
+    "mapping_copy": "/home/atb/aquasense_mapping_ws/data/incoming/aquasense_master_mission_20260928_033451.csv",
+    "working_copy": "/home/atb/aquasense_mapping_ws/data/processed/aquasense_master_mission_20260928_033451_working_copy.csv",
+    "rows": 4619,
+    "columns": 56,
+    "spatial_columns": [
+      "x_m",
+      "y_m",
+      "world_z_m",
+      "depth_m",
+      "standoff_distance_m"
+    ],
+    "ground_truth_columns": [
+      "target_distance_m"
+    ],
+    "ml_candidate_features": [
+      "mag_x_uT",
+      "mag_y_uT",
+      "mag_z_uT",
+      "mag_total_uT",
+      "mag_baseline_uT",
+      "mag_anomaly_uT",
+      "mag_gradient",
+      "pi_em_response",
+      "pi_em_score",
+      "acoustic_amplitude",
+      "acoustic_backscatter",
+      "echo_time_ms",
+      "signal_energy",
+      "signal_rms",
+      "peak_amplitude",
+      "dominant_frequency_hz",
+      "bandwidth_hz",
+      "spectral_centroid",
+      "spectral_entropy",
+      "snr_db",
+      "noise_level",
+      "measurement_uncertainty",
+      "sensor_noise"
+    ],
+    "leakage_exclusions": [
+      "target_distance_m",
+      "ai_prediction",
+      "fusion_status",
+      "ai_status"
+    ],
+    "analysis_json": "/home/atb/aquasense_mapping_ws/data/processed/aquasense_master_mission_20260928_033451_analysis.json",
+    "analysis_text": "/home/atb/aquasense_mapping_ws/data/processed/aquasense_master_mission_20260928_033451_analysis.txt"
+  },
+  {
+    "filename": "aquasense_master_mission_20260928_024147.csv",
+    "source": "/home/atb/aquasense_mapping_ws/data/incoming/aquasense_master_mission_20260928_024147.csv",
+    "mapping_copy": "/home/atb/aquasense_mapping_ws/data/incoming/aquasense_master_mission_20260928_024147.csv",
+    "working_copy": "/home/atb/aquasense_mapping_ws/data/processed/aquasense_master_mission_20260928_024147_working_copy.csv",
+    "rows": 13266,
+    "columns": 55,
+    "spatial_columns": [
+      "x_m",
+      "y_m",
+      "world_z_m",
+      "depth_m",
+      "standoff_distance_m"
+    ],
+    "ground_truth_columns": [
+      "target_distance_m"
+    ],
+    "ml_candidate_features": [
+      "mag_x_uT",
+      "mag_y_uT",
+      "mag_z_uT",
+      "mag_total_uT",
+      "mag_baseline_uT",
+      "mag_anomaly_uT",
+      "mag_gradient",
+      "pi_em_response",
+      "pi_em_score",
+      "acoustic_amplitude",
+      "acoustic_backscatter",
+      "echo_time_ms",
+      "signal_energy",
+      "signal_rms",
+      "peak_amplitude",
+      "dominant_frequency_hz",
+      "bandwidth_hz",
+      "spectral_centroid",
+      "spectral_entropy",
+      "snr_db",
+      "noise_level",
+      "measurement_uncertainty",
+      "sensor_noise"
+    ],
+    "leakage_exclusions": [
+      "target_distance_m",
+      "ai_prediction",
+      "fusion_status"
+    ],
+    "analysis_json": "/home/atb/aquasense_mapping_ws/data/processed/aquasense_master_mission_20260928_024147_analysis.json",
+    "analysis_text": "/home/atb/aquasense_mapping_ws/data/processed/aquasense_master_mission_20260928_024147_analysis.txt"
+  }
+]

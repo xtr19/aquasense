@@ -1,0 +1,122 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Name: AQUASENSE_LIVE_3D
+
+  Global Options:
+    Background Color: 12; 16; 22
+    Fixed Frame: world
+    Frame Rate: 20
+
+  Displays:
+
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Survey Grid
+      Cell Size: 100
+      Plane: XY
+      Plane Cell Count: 20
+      Reference Frame: world
+      Line Style:
+        Line Width: 0.5
+      Alpha: 0.35
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: 2 km x 2 km Survey Boundary
+      Topic: /aquasense/survey_boundary
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Live AUV
+      Topic: /aquasense/auv_position
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Bathymetry 3D Surface
+      Topic: /aquasense/seafloor_mesh
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: false
+      Name: Bathymetry Points
+      Topic: /aquasense/seafloor_pointcloud
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 3
+      Alpha: 1
+      Color Transformer: RGB8
+      Selectable: false
+
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: AI + Fusion Prospectivity
+      Topic: /aquasense/prospectivity_map
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 8
+      Alpha: 0.75
+      Color Transformer: RGB8
+      Selectable: false
+
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: High Confidence Metal Targets
+      Topic: /aquasense/anomaly_pointcloud
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 14
+      Alpha: 1
+      Color Transformer: RGB8
+      Selectable: false
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: 3D Target Hotspots
+      Topic: /aquasense/anomaly_3d_markers
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: AUV Survey Trajectory
+      Topic: /aquasense/mission_path
+      Line Style: Lines
+      Color: 0; 255; 0
+      Alpha: 1
+      Buffer Length: 1
+      Pose Style: None
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Live Sensor Information
+      Topic: /aquasense/map_information
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/Axes
+      Enabled: true
+      Name: XYZ Axes
+      Length: 100
+      Radius: 2
+
+  Views:
+
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 900
+      Focal Point:
+        X: 35
+        Y: -40.5
+        Z: -300
+      Pitch: 0.65
+      Yaw: 0.75
+      Near Clip Distance: 0.1
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05

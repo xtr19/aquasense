@@ -1,0 +1,31 @@
+==============================================
+        AQUASENSE MISSION REPORT
+==============================================
+
+Dataset: aquasense_dataset_20260912_005932.csv
+Total Sensor Samples: 79
+Mission Duration: 78.0 seconds
+
+---------- AI DETECTION RESULT ----------
+Peak AI Confidence: 70.83%
+Peak Detection Time: 78.00 seconds
+AI Status at Peak: HIGH_ANOMALY
+
+---------- FUSION RESULT ----------
+Peak Fusion Confidence: 98.73%
+Peak Fusion Time: 78.00 seconds
+Fusion Status: HIGH-CONFIDENCE TARGET
+
+---------- SENSOR VALUES AT PEAK ----------
+Magnetic Field: 79.394 uT
+PI-EM Response: 1.5108
+Acoustic Backscatter: 0.7746
+Stand-off Distance: 1.885 m
+
+---------- SYSTEM CONCLUSION ----------
+Multi-sensor data fusion successfully identified an underwater anomaly.
+Magnetic, PI-EM and acoustic responses increased simultaneously.
+The AI anomaly detector independently responded to the combined sensor pattern.
+AQUASENSE mission pipeline completed successfully.
+
+==============================================

@@ -1,0 +1,51 @@
+{
+  "depth_action": "kept_existing_depth",
+  "target_column": null,
+  "supervised_target_available": false,
+  "selected_features": [
+    "mag_x_uT",
+    "mag_y_uT",
+    "mag_z_uT",
+    "mag_total_uT",
+    "mag_anomaly_uT",
+    "mag_gradient",
+    "pi_em_response",
+    "acoustic_amplitude",
+    "signal_energy",
+    "signal_rms",
+    "dominant_frequency_hz",
+    "snr_db",
+    "noise_level"
+  ],
+  "removed_duplicate_features": [
+    "acoustic_backscatter"
+  ],
+  "removed_leakage_fields": [
+    "acoustic_score",
+    "ai_acoustic_feature",
+    "ai_confidence",
+    "ai_magnetic_feature",
+    "ai_pi_em_feature",
+    "ai_prediction",
+    "ai_raw_score",
+    "ai_standoff_m",
+    "ai_status",
+    "echo_time_ms",
+    "fusion_confidence",
+    "fusion_status",
+    "magnetic_score",
+    "pi_em_score",
+    "target_distance_m"
+  ],
+  "input_rows": 4619,
+  "clean_rows": 4520,
+  "removed_rows": 99,
+  "mode": "unsupervised",
+  "model": "IsolationForest",
+  "prediction_file": "/home/atb/aquasense_mapping_ws/data/outputs/run_20260928_161353_aquasense_master_mission_20260928_033451/anomaly_predictions.csv",
+  "anomalies": 1637,
+  "normal": 2883,
+  "spatial_mapping": "created",
+  "spatial_file": "/home/atb/aquasense_mapping_ws/data/outputs/run_20260928_161353_aquasense_master_mission_20260928_033451/spatial_map.csv",
+  "spatial_rows": 4520
+}

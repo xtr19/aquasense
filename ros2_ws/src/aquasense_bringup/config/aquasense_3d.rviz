@@ -1,0 +1,119 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+
+Visualization Manager:
+  Class: ""
+  Displays:
+
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Survey Reference Grid
+      Cell Size: 100
+      Plane: XY
+      Plane Cell Count: 20
+      Reference Frame: world
+
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: 3D Seafloor Terrain
+      Topic: /aquasense/seafloor_pointcloud
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 5
+      Alpha: 1
+      Decay Time: 0
+      Color Transformer: RGB8
+      Selectable: false
+
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: AI Fusion Prospectivity
+      Topic: /aquasense/prospectivity_pointcloud
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 8
+      Alpha: 1
+      Decay Time: 0
+      Color Transformer: RGB8
+      Selectable: false
+
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: High Confidence Targets
+      Topic: /aquasense/anomaly_pointcloud
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 12
+      Alpha: 1
+      Decay Time: 0
+      Color Transformer: RGB8
+      Selectable: false
+
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: AUV Survey Trajectory
+      Topic: /aquasense/mission_path
+      Line Style: Lines
+      Color: 25; 255; 0
+      Alpha: 1
+      Buffer Length: 1
+      Pose Style: None
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: 3D Anomaly Targets
+      Topic: /aquasense/anomaly_3d_markers
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: 2 km x 2 km Survey Boundary
+      Topic: /aquasense/survey_boundary
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Live AUV Position
+      Topic: /aquasense/auv_position
+      Queue Size: 1
+
+    - Class: rviz_default_plugins/TF
+      Enabled: false
+      Name: TF
+
+    - Class: rviz_default_plugins/LaserScan
+      Enabled: false
+      Name: Obstacle Scan
+
+  Enabled: true
+
+  Global Options:
+    Background Color: 20; 24; 30
+    Fixed Frame: world
+    Frame Rate: 20
+
+  Name: AQUASENSE_3D
+
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+
+  Views:
+
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1400
+      Focal Point:
+        X: 35
+        Y: -40.5
+        Z: -292.5
+      Pitch: 1.0
+      Yaw: 0.8
+      Near Clip Distance: 0.5
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05

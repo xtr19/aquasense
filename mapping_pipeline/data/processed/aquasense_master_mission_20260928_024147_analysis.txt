@@ -1,0 +1,104 @@
+AQUASENSE MAPPING DATASET ANALYSIS
+========================================================================
+
+Dataset : aquasense_master_mission_20260928_024147.csv
+Rows    : 13266
+Columns : 55
+
+[SPATIAL]
+  x_m
+  y_m
+  world_z_m
+  depth_m
+  standoff_distance_m
+
+[MAGNETOMETER]
+  mag_x_uT
+  mag_y_uT
+  mag_z_uT
+  mag_total_uT
+  mag_baseline_uT
+  mag_anomaly_uT
+  mag_gradient
+
+[PI_EM]
+  pi_em_response
+  pi_em_score
+
+[ACOUSTIC]
+  acoustic_amplitude
+  acoustic_backscatter
+  echo_time_ms
+  signal_energy
+  signal_rms
+  peak_amplitude
+  dominant_frequency_hz
+  bandwidth_hz
+  spectral_centroid
+  spectral_entropy
+  snr_db
+
+[NOISE]
+  noise_level
+  measurement_uncertainty
+  sensor_noise
+
+[GROUND_TRUTH]
+  target_distance_m
+
+[DERIVED]
+  magnetic_score
+  pi_em_score
+  acoustic_score
+  ai_prediction
+  fusion_status
+
+[POTENTIAL_LEAKAGE]
+  target_distance_m
+  ai_prediction
+  fusion_status
+
+[ML CANDIDATE FEATURES]
+  mag_x_uT
+  mag_y_uT
+  mag_z_uT
+  mag_total_uT
+  mag_baseline_uT
+  mag_anomaly_uT
+  mag_gradient
+  pi_em_response
+  pi_em_score
+  acoustic_amplitude
+  acoustic_backscatter
+  echo_time_ms
+  signal_energy
+  signal_rms
+  peak_amplitude
+  dominant_frequency_hz
+  bandwidth_hz
+  spectral_centroid
+  spectral_entropy
+  snr_db
+  noise_level
+  measurement_uncertainty
+  sensor_noise
+
+[LEAKAGE EXCLUSIONS]
+  target_distance_m
+  ai_prediction
+  fusion_status
+
+[CONSTANT COLUMNS]
+  mag_baseline_uT
+  sensor_angle_deg
+  target_orientation_deg
+  target_size
+  water_temperature_C
+  salinity_ppt
+  material_density
+  magnetic_susceptibility
+  electrical_conductivity
+  acoustic_impedance
+  sound_speed
+  target_shape
+  fusion_status
